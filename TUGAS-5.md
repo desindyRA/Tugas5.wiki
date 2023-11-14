@@ -81,3 +81,26 @@ from course;`
 ![Screenshot (112)](https://github.com/desindyRA/Tugas5/assets/133197588/72715633-d25a-4939-9158-7b897f4c6e14)
 
 
+* Menghitung nilai absolut dari `salary` 
+
+> dalam perintah ini yang menggunakan perintah `ABS` yang dimana perintah dari kueri ini berfungsi untuk menghitung nilai absolut dari kolom `salary` yang diambil dari table `instructor`, yang nantinyan outputnya akan berupa jika kita ingin melihat sebuah grafit gaji tanpa memperhatikan apakah nilainya positif ataukah negatif.
+Berikut adalah kolom hasil dari perintah ini
+
+`select abs(salary) as absolute_salary
+from instructor;`
+
+![Screenshot (113)](https://github.com/desindyRA/Tugas5/assets/133197588/3177d987-1e57-4c1c-9a5e-27e0bd6c664c)
+
+![Screenshot (115)](https://github.com/desindyRA/Tugas5/assets/133197588/5ec93e5c-2b36-4f2d-938d-cd29c6258e47)
+
+* Membulatkan ke atas kolom `budget` 
+
+> dalam perintah ini yang menggunakan perintah `ceiling` yang dimana perintah dari kueri ini berfungsi untuk membulatkan nilau ke atas dari kolom `budget` yang diambil dari table `department`, yang nantinyan outputnya akan berupa jika ingin memastikan bahwa anggarannya selalu dibulatkan ke atas
+Berikut adalah kolom hasil dari perintah ini
+
+`select ceiling(budget) as rounded_budget
+from department;`
+
+![Screenshot (116)](https://github.com/desindyRA/Tugas5/assets/133197588/10f394ca-3cb6-4daa-957a-a0b73b1c6600)
+
+![Screenshot (118)](https://github.com/desindyRA/Tugas5/assets/133197588/ec2fb374-619b-4527-b579-0304c8ac7de0)
