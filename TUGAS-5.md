@@ -28,6 +28,8 @@ from student;`
 
 ![Screenshot (99)](https://github.com/desindyRA/Tugas5/assets/133197588/c723cc81-1bc3-4136-9db5-9c3bf18a6244)
 
+**Execute syntax nya maka akan tampil seperti gambar dibawah ini**
+
 ![Screenshot (100)](https://github.com/desindyRA/Tugas5/assets/133197588/d4d14c74-4f63-48fe-9b99-914cec86f16c)
 
 
