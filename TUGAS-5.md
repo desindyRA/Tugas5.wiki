@@ -167,3 +167,27 @@ Berikut adalah kolom hasil dari perintah ini
 
 ![Screenshot (132)](https://github.com/desindyRA/Tugas5/assets/133197588/6f2eeb9d-4760-43b4-a5e5-36a68a35361b)
 
+
+* Membuat timestamp kustom 
+
+> dalam perintah ini yang menggunakan perintah `timestamp` yang dimana perintah dari kueri ini berfungsi untuk membuat timestamp kustom dengan nlai yang telah ditentukan, yang nantinya output nya dapat digunakan untuk mencatat waktu dan tanggal tertentu dalam sebuah basis data. 
+Berikut adalah kolom hasil dari perintah ini
+
+`select timestamp('2023-11-07 12:30:00') as custom_timestamp;`
+
+![Screenshot (133)](https://github.com/desindyRA/Tugas5/assets/133197588/bfd3150e-a0f3-4f23-93ce-2f7f31e18308)
+
+![Screenshot (134)](https://github.com/desindyRA/Tugas5/assets/133197588/664471c1-7c0f-4691-b075-f6f88ef31d46)
+
+
+* Menghitung total kredit 
+
+> dalam perintah ini yang menggunakan perintah `sum` yang dimana perintah dari kueri ini berfungsi untuk menghitung total kredit  yang diambil dari table `course`, yang nantinya output nya akan berupa untukmembrikan gambaran tentang total kredit yang ditawarkan oleh semua kursus
+Berikut adalah kolom hasil dari perintah ini
+
+`select sum(credits) as total_credits
+from course;`
+
+![Screenshot (135)](https://github.com/desindyRA/Tugas5/assets/133197588/42ed26f8-072c-4cff-94f2-ef48da47bec1)
+
+![Screenshot (136)](https://github.com/desindyRA/Tugas5/assets/133197588/9626fcbe-f5c9-4adb-b252-f9c686679d69)
