@@ -17,6 +17,10 @@
 
 # Create Select
 Berikut adalah penjelasan saya mengenai langkah-langkah saya dalam pengerjaan soal praktikum, adapun langkah-langkah yang telah saya lakukan dengan melanjutkan pengerjaan saya menggunakan database yang kemarin, berikut adalah langkah langkahnya.
-> hhvhv
+
+* Menggabungka ID dan nama dengan menggunakan spasi
 
 
+
+
+1. 1. 
