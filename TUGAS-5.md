@@ -1,4 +1,5 @@
 # Create Database
+
 1. Membuka DBeaver kemudian mengconectkannya ke mariadb dengan cara klik `Database => New Database Connection => pillih Mariadb => Next`
 
 ![image](https://github.com/desindyRA/Tugas5/assets/133197588/f86f784d-d952-4ec1-a61f-03372abfb118)
