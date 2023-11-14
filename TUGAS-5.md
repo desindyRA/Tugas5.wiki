@@ -13,6 +13,7 @@
 # Syntax Pembuatan Database
 1. Membuat Create databsase dengan nama `sampel_university` dalam syntax ini digunakan untuk membuat sebuah databse dengan nama `sampel_university` dalam database ini akan memuat semua table yang akan kita buat nantinya. kemuDian membuat syntax use `sampel_university` yang dimana perintah syntax ini gunakan untukmengubah isi basis data yang aktif menjadi sampel_univerisity
 
+![Screenshot 2023-11-08 112024](https://github.com/desindyRA/Tugas5/assets/133197588/e36c08e7-b523-4da0-8a47-97c3fd71e20e)
 
 
 # Create Select
