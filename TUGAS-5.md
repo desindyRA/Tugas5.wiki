@@ -95,7 +95,7 @@ from instructor;`
 
 * Membulatkan ke atas kolom `budget` 
 
-> dalam perintah ini yang menggunakan perintah `ceiling` yang dimana perintah dari kueri ini berfungsi untuk membulatkan nilau ke atas dari kolom `budget` yang diambil dari table `department`, yang nantinyan outputnya akan berupa jika ingin memastikan bahwa anggarannya selalu dibulatkan ke atas
+> dalam perintah ini yang menggunakan perintah `ceiling` yang dimana perintah dari kueri ini berfungsi untuk membulatkan nilai ke atas dari kolom `budget` yang diambil dari table `department`, yang nantinya outputnya akan berupa jika ingin memastikan bahwa anggarannya selalu dibulatkan ke atas
 Berikut adalah kolom hasil dari perintah ini
 
 `select ceiling(budget) as rounded_budget
@@ -104,3 +104,16 @@ from department;`
 ![Screenshot (116)](https://github.com/desindyRA/Tugas5/assets/133197588/10f394ca-3cb6-4daa-957a-a0b73b1c6600)
 
 ![Screenshot (118)](https://github.com/desindyRA/Tugas5/assets/133197588/ec2fb374-619b-4527-b579-0304c8ac7de0)
+
+
+* Membulatkan ke bawah kolom `salary` 
+
+> dalam perintah ini yang menggunakan perintah `floor` yang dimana perintah dari kueri ini berfungsi untuk membulatkan nilai ke bawah dari kolom `salary` yang diambil dari table `instructor`, yang nantinya output nya akan berupa untuk menyesuaikan gaji ke nilai bulat terdekat yang lebih rendah. 
+Berikut adalah kolom hasil dari perintah ini
+
+`select floor(salary) as rounded_salary
+from instructor;`
+
+![Screenshot (119)](https://github.com/desindyRA/Tugas5/assets/133197588/86b0a293-7f39-4e45-8a6b-1b3197dee0cc)
+
+![Screenshot (121)](https://github.com/desindyRA/Tugas5/assets/133197588/24c73191-9821-4952-9fd5-4edd27eccde7)
