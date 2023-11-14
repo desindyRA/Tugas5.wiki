@@ -42,5 +42,28 @@ from student;`
 ![Screenshot (103)](https://github.com/desindyRA/Tugas5/assets/133197588/05accd7f-57fe-4316-ad64-08205f491e77)
 
 
+* Mengambil tiga karakter pertama dari kolom `name`
+
+> dalam perintah ini yang menggunakan perintah `substring` yang dimana perintah dari kueri ini berfungsi untuk mengambil tigas karakter pertama dari suatu kolom `name` yang diambil dari table `student`, yang anntinya outputnya akan berupa sebuah penggalan tigas karakter pertama dari setiap nama. 
+Berikut adalah kolom hasil dari perintah ini
+
+`select substring(name, 1, 3) as result
+from student;`
+
+![Screenshot (104)](https://github.com/desindyRA/Tugas5/assets/133197588/9cefd434-12ef-41e0-b2a7-a04382b6c90a)
+
+![Screenshot (106)](https://github.com/desindyRA/Tugas5/assets/133197588/6c26b86e-7d33-40e7-a82e-f11f8646bba1)
+
+
+* Menghitung panjang kolom `name`
+
+> dalam perintah ini yang menggunakan perintah `lenght` yang dimana perintah dari kueri ini berfungsi untuk menghitung panjang dari karakter yang terdapat pada kolom `name` yang diambil dari table `student`, yang nantinyan outputnya akan berupa untuk mengetahui berapa panjang dari setiap nama dalam tabel
+Berikut adalah kolom hasil dari perintah ini
+
+`select length(name) as length_of_name
+from student;`
+
+![Screenshot (109)](https://github.com/desindyRA/Tugas5/assets/133197588/e6eef023-07e9-487f-8c1a-c99a399a7d0f)
+
 
 
