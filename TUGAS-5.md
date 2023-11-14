@@ -117,3 +117,53 @@ from instructor;`
 ![Screenshot (119)](https://github.com/desindyRA/Tugas5/assets/133197588/86b0a293-7f39-4e45-8a6b-1b3197dee0cc)
 
 ![Screenshot (121)](https://github.com/desindyRA/Tugas5/assets/133197588/24c73191-9821-4952-9fd5-4edd27eccde7)
+
+
+* Membulatkan kolom `budget` menjadi 2 desimal 
+
+> dalam perintah ini yang menggunakan perintah `round` yang dimana perintah dari kueri ini berfungsi untuk membulatkan nilai pada kolom `budget` yang diambil dari table `department`, yang nantinya output nya akan berupa untuk menampilkan anggaran dengan presisi dua desimal
+Berikut adalah kolom hasil dari perintah ini
+
+`select round(budget, 2) as rounded_budget
+from department;`
+
+![Screenshot (122)](https://github.com/desindyRA/Tugas5/assets/133197588/8e8e367a-2824-4b93-869a-2c466db799fa)
+
+![Screenshot (124)](https://github.com/desindyRA/Tugas5/assets/133197588/cd5033c2-5ab8-4abd-b8d9-d90e0aad7ce3)
+
+
+* Menghitung akar kuadrat dari `salary`
+
+> dalam perintah ini yang menggunakan perintah `sqrt` yang dimana perintah dari kueri ini berfungsi untuk menghitung akar kuadrat dari kolom `salary` yang diambil dari table `instructor`, yang nantinya output nya akan berupa untuk memberikan pandangan yang berbeda tentang distribusi dari gaji. 
+Berikut adalah kolom hasil dari perintah ini
+
+`select sqrt(salary) as square_root_salary
+from instructor;`
+
+![Screenshot (125)](https://github.com/desindyRA/Tugas5/assets/133197588/9316b97f-916a-4d07-92de-38f0406da028)
+
+![Screenshot (127)](https://github.com/desindyRA/Tugas5/assets/133197588/78656afc-5521-4619-8f2e-d2297c2a1c81)
+
+* Mendapatkan tanggal sekarang 
+
+> dalam perintah ini yang menggunakan perintah `curdate` yang dimana perintah dari kueri ini berfungsi untuk mendapatkan tanggal saat ini, yang nantinya output nya akan berupa untuk menampilkan sebuah tanggal saat ini yang terdapat dalam sql. 
+Berikut adalah kolom hasil dari perintah ini
+
+`select curdate() as tanggal_sekarang;`
+
+![Screenshot (128)](https://github.com/desindyRA/Tugas5/assets/133197588/7786c519-dc56-4713-a48f-be43d0296f6a)
+
+![Screenshot (130)](https://github.com/desindyRA/Tugas5/assets/133197588/b5798be2-f9d9-4d2e-ad6d-7fcd2a4c72a4)
+
+
+* Mendapatkan waktu sekarang 
+
+> dalam perintah ini yang menggunakan perintah `curtime` yang dimana perintah dari kueri ini berfungsi untuk mendapatkan waktu saat ini, yang nantinya output nya akan berupa untuk menampilkan sebuah waktu saat ini yang terdapat dalam sql. 
+Berikut adalah kolom hasil dari perintah ini
+
+`select curtime() as tanggal_sekarang;`
+
+![Screenshot (131)](https://github.com/desindyRA/Tugas5/assets/133197588/1129ec5b-7d45-49a1-b4c5-4b4623c716db)
+
+![Screenshot (132)](https://github.com/desindyRA/Tugas5/assets/133197588/6f2eeb9d-4760-43b4-a5e5-36a68a35361b)
+
