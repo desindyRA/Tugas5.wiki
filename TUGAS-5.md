@@ -63,7 +63,21 @@ Berikut adalah kolom hasil dari perintah ini
 `select length(name) as length_of_name
 from student;`
 
+![Screenshot (108)](https://github.com/desindyRA/Tugas5/assets/133197588/3220a3b2-cdb1-4275-b526-d4d9a9b3a633)
+
 ![Screenshot (109)](https://github.com/desindyRA/Tugas5/assets/133197588/e6eef023-07e9-487f-8c1a-c99a399a7d0f)
 
+
+* Mengganti `sampel` dengan `contoh` dalam kolom `title`
+
+> dalam perintah ini yang menggunakan perintah `replace` yang dimana perintah dari kueri ini berfungsi untuk menggatikan pada setiap kemunculan dari kata `sampel` dengan `contoh` dalam kolom `title` yang diambil dari table `course`, yang nantinyan outputnya akan berupa hal yang dapat digunakan untuk bisa mengubah atau memperbarui suatu data agar sesuai. 
+Berikut adalah kolom hasil dari perintah ini
+
+`select replace(title, 'sampel', 'contoh') as modified_title
+from course;`
+
+![Screenshot (110)](https://github.com/desindyRA/Tugas5/assets/133197588/19243a22-c40b-43f6-8238-ca68f87c74d8)
+
+![Screenshot (112)](https://github.com/desindyRA/Tugas5/assets/133197588/72715633-d25a-4939-9158-7b897f4c6e14)
 
 
