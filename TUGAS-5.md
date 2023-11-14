@@ -20,7 +20,9 @@ Berikut adalah penjelasan saya mengenai langkah-langkah saya dalam pengerjaan so
 
 * Menggabungka ID dan nama dengan menggunakan spasi
 
+> dalam perintah ini yang mana menggunakan perintah `Select Concat_WS` digunakan untuk menggabungkan nilai dari kolom `ID` dan `name` yang diambil dari table `student`. Berikut adalah kolom hasil dari perintah ini
 
+`select concat_ws(' ',ID, name) as PROFIL
+from student;`
 
-
-1. 1. 
+![Screenshot (99)](https://github.com/desindyRA/Tugas5/assets/133197588/c723cc81-1bc3-4136-9db5-9c3bf18a6244)
