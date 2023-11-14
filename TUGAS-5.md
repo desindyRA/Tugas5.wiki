@@ -43,6 +43,9 @@ from student;`
 
 ![Screenshot (101)](https://github.com/desindyRA/Tugas5/assets/133197588/a5c09dc1-4606-4e36-86f7-bb289a50ca81)
 
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
+
 ![Screenshot (103)](https://github.com/desindyRA/Tugas5/assets/133197588/05accd7f-57fe-4316-ad64-08205f491e77)
 
 
@@ -55,6 +58,9 @@ Berikut adalah kolom hasil dari perintah ini
 from student;`
 
 ![Screenshot (104)](https://github.com/desindyRA/Tugas5/assets/133197588/9cefd434-12ef-41e0-b2a7-a04382b6c90a)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (106)](https://github.com/desindyRA/Tugas5/assets/133197588/6c26b86e-7d33-40e7-a82e-f11f8646bba1)
 
@@ -69,6 +75,9 @@ from student;`
 
 ![Screenshot (108)](https://github.com/desindyRA/Tugas5/assets/133197588/3220a3b2-cdb1-4275-b526-d4d9a9b3a633)
 
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
+
 ![Screenshot (109)](https://github.com/desindyRA/Tugas5/assets/133197588/e6eef023-07e9-487f-8c1a-c99a399a7d0f)
 
 
@@ -81,6 +90,9 @@ Berikut adalah kolom hasil dari perintah ini
 from course;`
 
 ![Screenshot (110)](https://github.com/desindyRA/Tugas5/assets/133197588/19243a22-c40b-43f6-8238-ca68f87c74d8)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (112)](https://github.com/desindyRA/Tugas5/assets/133197588/72715633-d25a-4939-9158-7b897f4c6e14)
 
@@ -95,6 +107,9 @@ from instructor;`
 
 ![Screenshot (113)](https://github.com/desindyRA/Tugas5/assets/133197588/3177d987-1e57-4c1c-9a5e-27e0bd6c664c)
 
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
+
 ![Screenshot (115)](https://github.com/desindyRA/Tugas5/assets/133197588/5ec93e5c-2b36-4f2d-938d-cd29c6258e47)
 
 * Membulatkan ke atas kolom `budget` 
@@ -106,6 +121,9 @@ Berikut adalah kolom hasil dari perintah ini
 from department;`
 
 ![Screenshot (116)](https://github.com/desindyRA/Tugas5/assets/133197588/10f394ca-3cb6-4daa-957a-a0b73b1c6600)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (118)](https://github.com/desindyRA/Tugas5/assets/133197588/ec2fb374-619b-4527-b579-0304c8ac7de0)
 
@@ -120,6 +138,9 @@ from instructor;`
 
 ![Screenshot (119)](https://github.com/desindyRA/Tugas5/assets/133197588/86b0a293-7f39-4e45-8a6b-1b3197dee0cc)
 
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
+
 ![Screenshot (121)](https://github.com/desindyRA/Tugas5/assets/133197588/24c73191-9821-4952-9fd5-4edd27eccde7)
 
 
@@ -132,6 +153,9 @@ Berikut adalah kolom hasil dari perintah ini
 from department;`
 
 ![Screenshot (122)](https://github.com/desindyRA/Tugas5/assets/133197588/8e8e367a-2824-4b93-869a-2c466db799fa)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (124)](https://github.com/desindyRA/Tugas5/assets/133197588/cd5033c2-5ab8-4abd-b8d9-d90e0aad7ce3)
 
@@ -146,6 +170,9 @@ from instructor;`
 
 ![Screenshot (125)](https://github.com/desindyRA/Tugas5/assets/133197588/9316b97f-916a-4d07-92de-38f0406da028)
 
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
+
 ![Screenshot (127)](https://github.com/desindyRA/Tugas5/assets/133197588/78656afc-5521-4619-8f2e-d2297c2a1c81)
 
 * Mendapatkan tanggal sekarang 
@@ -156,6 +183,9 @@ Berikut adalah kolom hasil dari perintah ini
 `select curdate() as tanggal_sekarang;`
 
 ![Screenshot (128)](https://github.com/desindyRA/Tugas5/assets/133197588/7786c519-dc56-4713-a48f-be43d0296f6a)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (130)](https://github.com/desindyRA/Tugas5/assets/133197588/b5798be2-f9d9-4d2e-ad6d-7fcd2a4c72a4)
 
@@ -169,6 +199,9 @@ Berikut adalah kolom hasil dari perintah ini
 
 ![Screenshot (131)](https://github.com/desindyRA/Tugas5/assets/133197588/1129ec5b-7d45-49a1-b4c5-4b4623c716db)
 
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
+
 ![Screenshot (132)](https://github.com/desindyRA/Tugas5/assets/133197588/6f2eeb9d-4760-43b4-a5e5-36a68a35361b)
 
 
@@ -180,6 +213,9 @@ Berikut adalah kolom hasil dari perintah ini
 `select timestamp('2023-11-07 12:30:00') as custom_timestamp;`
 
 ![Screenshot (133)](https://github.com/desindyRA/Tugas5/assets/133197588/bfd3150e-a0f3-4f23-93ce-2f7f31e18308)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (134)](https://github.com/desindyRA/Tugas5/assets/133197588/664471c1-7c0f-4691-b075-f6f88ef31d46)
 
@@ -194,6 +230,9 @@ from course;`
 
 ![Screenshot (135)](https://github.com/desindyRA/Tugas5/assets/133197588/42ed26f8-072c-4cff-94f2-ef48da47bec1)
 
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
+
 ![Screenshot (136)](https://github.com/desindyRA/Tugas5/assets/133197588/9626fcbe-f5c9-4adb-b252-f9c686679d69)
 
 * Menghitung rata-rata Gaji
@@ -205,6 +244,9 @@ Berikut adalah kolom hasil dari perintah ini
 from instructor;`
 
 ![Screenshot (137)](https://github.com/desindyRA/Tugas5/assets/133197588/ad407ee4-2df6-4685-b9d3-331dd98b0eb2)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (138)](https://github.com/desindyRA/Tugas5/assets/133197588/aa800d29-69b1-4311-b383-0567d34e9dd8)
 
@@ -218,6 +260,9 @@ Berikut adalah kolom hasil dari perintah ini
 from student;`
 
 ![Screenshot (139)](https://github.com/desindyRA/Tugas5/assets/133197588/39d8539b-14bb-4a45-867e-2507ee6cc7b9)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (140)](https://github.com/desindyRA/Tugas5/assets/133197588/1dc76b98-0d42-4079-9388-1a247f3be0fe)
 
@@ -233,5 +278,8 @@ group by dept_name
 having count(*) > 1;`
 
 ![Screenshot (141)](https://github.com/desindyRA/Tugas5/assets/133197588/39451aa0-22dd-42a4-b3ab-0d4b2692321a)
+
+***
+Execute syntax nya maka akan tampil seperti gambar dibawah ini
 
 ![Screenshot (142)](https://github.com/desindyRA/Tugas5/assets/133197588/587ab245-87e8-41d6-968f-5226ec970065)
