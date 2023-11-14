@@ -182,7 +182,7 @@ Berikut adalah kolom hasil dari perintah ini
 
 * Menghitung total kredit 
 
-> dalam perintah ini yang menggunakan perintah `sum` yang dimana perintah dari kueri ini berfungsi untuk menghitung total kredit  yang diambil dari table `course`, yang nantinya output nya akan berupa untukmembrikan gambaran tentang total kredit yang ditawarkan oleh semua kursus
+> dalam perintah ini yang menggunakan perintah `sum` yang dimana perintah dari kueri ini berfungsi untuk menghitung total kredit  yang diambil dari table `course`, yang nantinya output nya akan berupa untuk membrikan gambaran tentang total kredit yang ditawarkan oleh semua kursus
 Berikut adalah kolom hasil dari perintah ini
 
 `select sum(credits) as total_credits
@@ -191,3 +191,43 @@ from course;`
 ![Screenshot (135)](https://github.com/desindyRA/Tugas5/assets/133197588/42ed26f8-072c-4cff-94f2-ef48da47bec1)
 
 ![Screenshot (136)](https://github.com/desindyRA/Tugas5/assets/133197588/9626fcbe-f5c9-4adb-b252-f9c686679d69)
+
+* Menghitung rata-rata Gaji
+
+> dalam perintah ini yang menggunakan perintah `avg` yang dimana perintah dari kueri ini berfungsi untuk menghitung rata rata gaji yang diambil dari table `instructor`, yang nantinya output nya akan memberikan indekasi umum tentang tingkat upah yang diberikan diantara instruktur.
+Berikut adalah kolom hasil dari perintah ini
+
+`select avg(salary) as average_salary
+from instructor;`
+
+![Screenshot (137)](https://github.com/desindyRA/Tugas5/assets/133197588/ad407ee4-2df6-4685-b9d3-331dd98b0eb2)
+
+![Screenshot (138)](https://github.com/desindyRA/Tugas5/assets/133197588/aa800d29-69b1-4311-b383-0567d34e9dd8)
+
+
+* Menghitung total jumlah Mahasiswa
+
+> dalam perintah ini yang menggunakan perintah `count` yang dimana perintah dari kueri ini berfungsi untuk menghitung total jumlah keseluruhan yang diambil dari table `student`, yang nantinya output nya akan memberikan informasi tentang jumlah total mahasiswa dalam database tersebut
+Berikut adalah kolom hasil dari perintah ini
+
+`select count(*) as total_students
+from student;`
+
+![Screenshot (139)](https://github.com/desindyRA/Tugas5/assets/133197588/39d8539b-14bb-4a45-867e-2507ee6cc7b9)
+
+![Screenshot (140)](https://github.com/desindyRA/Tugas5/assets/133197588/1dc76b98-0d42-4079-9388-1a247f3be0fe)
+
+
+* Menghitung total jumlah Mahasiswa per-departemen yang memiliki lebih dari 1 Mahasiswa
+
+> dalam perintah ini yang menggunakan perintah `group by` dengan mengelompokkan dapartemen dan klausa `having` yang dimana perintah dari kueri ini berfungsi untuk mefilter departemen yang memiliki lebih dari 1 mahasiswa, yang diambil dari table `student`, yang nantinya output nya akan memberikan informasi tentang jumlah mahasiswa per-departemenya yang telah memenuhi syarat dan kriteria dalam database tersebut
+Berikut adalah kolom hasil dari perintah ini
+
+`select dept_name, count(*) as total_students
+from student
+group by dept_name 
+having count(*) > 1;`
+
+![Screenshot (141)](https://github.com/desindyRA/Tugas5/assets/133197588/39451aa0-22dd-42a4-b3ab-0d4b2692321a)
+
+![Screenshot (142)](https://github.com/desindyRA/Tugas5/assets/133197588/587ab245-87e8-41d6-968f-5226ec970065)
